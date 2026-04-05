@@ -1,0 +1,17 @@
+//@version=5
+indicator("Merged Indicator", overlay=true)
+
+// Reference B complete code as base here
+
+// Input toggle
+vbOn = input.bool(false, "w/ Volume Breakout", group=mgnrl)
+vbActual = vbOn
+
+// Reference A code wrapped in "if vbActual" conditions
+if vbActual
+    // Swing detection code here
+    // Pivot detection code here
+    // Breakout detection code here
+    // Volume delta code here
+
+// No other changes to either script
